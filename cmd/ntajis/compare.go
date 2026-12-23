@@ -5,7 +5,7 @@ import (
 	"encoding/csv"
 	"fmt"
 
-	"textcodecs"
+	"github.com/moriyoshi/textcodecs"
 )
 
 type compareSpec struct {

@@ -15,7 +15,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"textcodecs"
+	"github.com/moriyoshi/textcodecs"
 )
 
 //go:embed static/*

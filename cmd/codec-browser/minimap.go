@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"textcodecs"
+	"github.com/moriyoshi/textcodecs"
 )
 
 const minimapRows = 256
